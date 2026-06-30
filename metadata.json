@@ -1,0 +1,8 @@
+{
+  "name": "NewsLens",
+  "description": "AI-powered news bias detector, factual claim extractor, and ELI5 simplifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_LLM_API"
+  ]
+}
